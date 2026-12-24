@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/b98e6dd7-89fd-4e24-a13a-599379baec84
+
 # Internet Healthcheck
 
 A small Raspberry Pi service that records the health of your internet connection and helps you investigate dropouts.

@@ -12,7 +12,6 @@ First public release.
 
 ### Changed
 
-- Renamed from `internet-monitor` to `internet-healthcheck`, including the service, user, folders and main file. Existing installs must [migrate](docs/migrate-from-internet-monitor.md)
 - New dark dashboard with a full-screen live scene that streams speed-test data as it is measured, and separate ping, DNS and web charts
 - Charts show exact values on hover, touch or with the arrow keys
 - A report's headline describes the worst incident in the time window, not only the nearest cycle

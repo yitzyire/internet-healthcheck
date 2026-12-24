@@ -62,8 +62,6 @@ Open `http://<pi-address>:8080`.
 
 Copy the new `*.py` files and `web` folder over the old ones, then run `sudo systemctl restart internet-healthcheck`. Your settings and history are kept. See the [changelog](CHANGELOG.md) for what changed.
 
-If your install is still named `internet-monitor`, [migrate it](docs/migrate-from-internet-monitor.md) instead.
-
 ## Configuration
 
 Settings come from `config.env` beside `settings.py`, or from environment variables, which take priority.

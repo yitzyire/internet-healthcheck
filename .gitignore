@@ -1,6 +1,5 @@
-# Local settings and private notes
+# Local settings
 config.env
-INTERNET_MONITOR_README.md
 backups/
 *.bak
 

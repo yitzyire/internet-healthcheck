@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/b98e6dd7-89fd-4e24-a13a-599379baec84
-
 # Internet Healthcheck
 
 A small Raspberry Pi service that records the health of your internet connection and helps you investigate dropouts.
@@ -9,6 +5,8 @@ A small Raspberry Pi service that records the health of your internet connection
 Every five seconds it runs ping, DNS, TCP and HTTPS checks, stores the results in SQLite, and serves a dashboard. Enter the time of a problem and it produces a plain-text report of what was and wasn't working.
 
 It is most useful connected directly to the ISP router, outside any firewall or failover gateway that could hide a fault.
+
+https://github.com/user-attachments/assets/b98e6dd7-89fd-4e24-a13a-599379baec84
 
 ![Dashboard during a speed test, with data streaming out of a black hole, using sample data](docs/dashboard.jpg)
 

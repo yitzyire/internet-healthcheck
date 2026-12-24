@@ -1,0 +1,21 @@
+# Local settings and private notes
+config.env
+INTERNET_MONITOR_README.md
+backups/
+*.bak
+
+# Monitoring data
+*.sqlite3
+*.sqlite3-*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Keys and editor files
+.env
+*.pem
+*.key
+.claude/
+.vscode/

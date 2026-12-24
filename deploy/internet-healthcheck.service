@@ -1,0 +1,21 @@
+[Unit]
+Description=Internet Healthcheck
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=internet-healthcheck
+Group=internet-healthcheck
+ExecStart=/usr/bin/python3 /opt/internet-healthcheck/internet_healthcheck.py
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=5
+StateDirectory=internet-healthcheck
+StateDirectoryMode=0750
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -8,8 +8,6 @@ It is most useful connected directly to the ISP router, outside any firewall or 
 
 https://github.com/user-attachments/assets/b98e6dd7-89fd-4e24-a13a-599379baec84
 
-![Dashboard during a speed test, with data streaming out of a black hole, using sample data](docs/dashboard.jpg)
-
 ## Features
 
 - Live status and response-time history for each check
